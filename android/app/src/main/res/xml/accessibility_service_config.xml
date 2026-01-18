@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="typeWindowContentChanged|typeViewScrolled|typeWindowStateChanged"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityFlags="flagReportViewIds|flagIncludeNotImportantViews|flagRequestScreenshots"
+    android:canRetrieveWindowContent="true"
+    android:canPerformGestures="true"
+    android:canTakeScreenshot="true"
+    android:description="@string/accessibility_service_description"
+    android:notificationTimeout="100"
+    android:settingsActivity=".ui.SettingsActivity"
+    android:packageNames="com.qianshou.app,com.bumble.app" />
+
+<!--
+    配置说明：
+    - accessibilityEventTypes: 只监听必要事件，降低系统负载
+      - typeWindowContentChanged: 窗口内容变化（列表刷新、页面切换）
+      - typeViewScrolled: 滚动事件（检测用户浏览行为）
+      - typeWindowStateChanged: 窗口状态变化（APP切换）
+    
+    - accessibilityFlags:
+      - flagReportViewIds: 返回View的resource-id（辅助定位）
+      - flagIncludeNotImportantViews: 包含被标记为不重要的View
+      - flagRequestScreenshots: 允许截图
+    
+    - packageNames: 严格限定监听的APP包名
+      - com.qianshou.app: 牵手APP（需实测确认）
+      - com.bumble.app: Bumble
+    
+    - canPerformGestures: 允许模拟手势（滑动、点击）
+    - canTakeScreenshot: 允许截图功能
+-->

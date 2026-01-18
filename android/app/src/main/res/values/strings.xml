@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AI Dating Avatar</string>
+    <string name="accessibility_service_description">AI约会分身需要无障碍权限来读取约会APP的界面内容，并帮助您智能筛选匹配对象。此服务仅在牵手和Bumble应用中工作。</string>
+</resources>
